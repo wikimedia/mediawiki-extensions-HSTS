@@ -1,0 +1,12 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"hsts-desc": "فی ورتݨ آلے بنیاد تے HSTS (HTTP Strict Transport Security)",
+	"hsts-tog": "HTTP Strict Transport Security (HSTS) فعال کرو",
+	"hsts-https-tog": "HTTP Strict Transport Security (HSTS) فعال کرو<br />اے ترجیح بدلݨ کیتے اے صفحہ HTTPS نال ول لوڈ کرو۔",
+	"hsts-beta-feature-message": "ہمیشہ محفوظ رابطہ ورتو",
+	"hsts-beta-feature-description": "اے ایں ویب سائٹ تے تساں کوں لاگ آؤٹ کرݨ دے بعد وی محفوظ رکھ کے تساں دی حفاظت مضبوط کریندے، تے یقینی بݨیندے جو کوئی تساں دی براؤزنگ دے دوران تساں تے جاسوسی کائنی کر سڳدا۔ ایں اختیار دے فعال ہووݨ تے ایں ٹیکنالوجی (HSTS) دی حمایت کرݨ آلے حالیہ براؤزر نال، کوئی وی حفاظتی تنبیہ ٻہوں امکان ہے جو تساں تے سچا حملہ ہووے۔"
+}
